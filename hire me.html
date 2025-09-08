@@ -1,0 +1,167 @@
+<!-- Paste this inside your site where you want the "Hire Me" section to appear -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hire Me Section</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#06b6d4;
+      --glass: rgba(255,255,255,0.03);
+      --radius:16px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{ background: linear-gradient(180deg,#071028 0%, #071a2a 100%); color:#e6eef6; margin:0; padding:40px; display:flex; justify-content:center; align-items:flex-start; min-height:100vh;}
+    .hire-card{
+      width:900px; max-width:95%;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border-radius:var(--radius); padding:28px; box-shadow:0 8px 30px rgba(2,6,23,0.6); backdrop-filter: blur(6px);
+      display:grid; grid-template-columns: 1fr 360px; gap:22px; align-items:center;
+    }
+    .left h2{ margin:0 0 8px 0; font-size:28px; letter-spacing:-0.2px;}
+    .sub{ color:var(--muted); margin:0 0 18px 0; font-size:15px;}
+    .skills{ display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px;}
+    .chip{ background:var(--glass); padding:8px 10px; border-radius:999px; font-size:13px; color:var(--muted);}
+    .blurb{ line-height:1.6; color:#dbe9f6; margin-bottom:18px;}
+    .projects{ margin-bottom:18px;}
+    .project-item{ background:rgba(255,255,255,0.02); padding:10px; border-radius:10px; margin-bottom:10px; font-size:14px;}
+    .why{ display:flex; gap:12px; align-items:center; margin-bottom:18px;}
+    .dot{ width:12px;height:12px;border-radius:50%; background:var(--accent); box-shadow:0 4px 14px rgba(6,182,212,0.18);}
+    .cta-row{ display:flex; gap:12px; align-items:center;}
+    .btn{
+      border:0; padding:10px 14px; border-radius:12px; cursor:pointer; font-weight:600; font-size:14px;
+      background: linear-gradient(90deg,var(--accent), #0ea5b7); color:#032028;
+      box-shadow: 0 8px 22px rgba(6,182,212,0.12);
+    }
+    .btn.secondary{ background:transparent; color:var(--muted); border:1px solid rgba(255,255,255,0.04); box-shadow:none; }
+    /* Right column */
+    .right{ background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px; border-radius:12px; display:flex; flex-direction:column; gap:12px; align-items:center;}
+    .avatar{ width:120px; height:120px; border-radius:12px; background:linear-gradient(135deg,#0ea5b7,#0369a1); display:flex; align-items:center; justify-content:center; font-size:36px; font-weight:700; color:#022; box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+    .stat{ width:100%; display:flex; justify-content:space-between; gap:8px; font-size:14px; color:var(--muted);}
+    .stat strong{ color:#e6eef6; font-size:15px; }
+    .contact-link{ font-size:13px; color:var(--muted); text-decoration:none; margin-top:6px;}
+    /* modal */
+    .modal-backdrop{ position:fixed; inset:0; background:rgba(2,6,23,0.6); display:none; align-items:center; justify-content:center; z-index:60;}
+    .modal{ background:#071726; padding:20px; border-radius:12px; width:420px; max-width:94%; box-shadow:0 12px 50px rgba(2,6,23,0.7); color:#e6eef6;}
+    .modal h3{ margin:0 0 8px 0;}
+    .form-row{ display:flex; gap:8px; margin-bottom:8px;}
+    input, textarea{ width:100%; padding:10px; border-radius:8px; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.03); color:#dbe9f6; font-size:14px; }
+    textarea{ min-height:100px; resize:vertical;}
+    .modal .actions{ display:flex; gap:8px; justify-content:flex-end; margin-top:10px;}
+    .note{ font-size:12px; color:var(--muted); margin-top:8px;}
+    @media (max-width:880px){
+      .hire-card{ grid-template-columns: 1fr; }
+      .right{ flex-direction:row; justify-content:space-between; align-items:center; padding:12px;}
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hire-card" id="hire-me">
+    <div class="left">
+      <h2>Hire Me — I build delightful web experiences</h2>
+      <p class="sub">I'm <strong>Suman Kumar</strong> — a web developer who turns ideas into polished, performant websites & apps.</p>
+
+      <div class="skills" aria-hidden="false">
+        <!-- Replace or remove chips as needed -->
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">AutoCAD</span>
+        <span class="chip">Python</span>
+      </div>
+
+      <p class="blurb">
+        I deliver clean, maintainable code and beautiful UI. I build everything from one-page portfolios to full-stack
+        (mini e-commerce, dashboards, real-time features). I care about performance, accessibility, and shipping reliable solutions.
+      </p>
+
+      <div class="projects" aria-label="Top projects">
+        <div class="project-item"><strong>Mini E-commerce</strong> — product listing, login, cart, checkout simulation (HTML/CSS/JS + Node). </div>
+        <div class="project-item"><strong>Analog Clock</strong> — a real-time JavaScript clock with smooth hour, minute, second, and millisecond hands. </div>
+        <div class="project-item"><strong>Portfolio Website</strong> — responsive personal site with contact and project gallery.</div>
+      </div>
+
+      <div class="why">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <div style="font-weight:700">Why hire me?</div>
+          <div style="color:var(--muted); font-size:14px">“Hire me because I deliver clean, responsive, and user-friendly projects on time. I’m a fast learner and problem-solver who adds real value to every project.”</div>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <button class="btn" id="openContact">Let's work together</button>
+        <a class="btn secondary" href="project.html" title="See my work">See projects</a>
+      </div>
+    </div>
+
+    <aside class="right" aria-label="Profile & stats">
+          <img class="avatar" src="suman.jpg.jpeg" alt="Profile photo" />
+      <div style="flex:1;">
+        <div style="font-weight:700">SUMAN KUMAR</div>
+        <div class="contact-link">Full-stack web developer •</div>
+        <div style="height:10px"></div>
+        <div class="stat"><span>Experience</span><strong>Freshers</strong></div>
+        <div class="stat"><span>Completed projects</span><strong>4+</strong></div>
+        <div class="stat"><span>Available</span><strong>Yes</strong></div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Contact Modal -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+      <h3 id="contactTitle">Send a message</h3>
+      <p style="color:var(--muted); margin-top:0; margin-bottom:12px;">Tell me about your project and I'll get back within 24–48 hours.</p>
+
+      <div class="form-row">
+        <input id="name" placeholder="Your name" />
+      </div>
+      <div class="form-row">
+        <input id="email" placeholder="Your email" />
+      </div>
+      <div>
+        <textarea id="message" placeholder="Short description of the project"></textarea>
+      </div>
+
+      <div class="actions">
+        <button class="btn secondary" id="closeModal">Cancel</button>
+        <button class="btn" id="sendBtn">Send message</button>
+      </div>
+      <p class="note">Or email me directly at <strong>sj9789310@gmail.com</strong></p>
+    </div>
+  </div>
+
+  <script>
+    // Basic modal + "send" simulation. Replace with real backend integration as needed.
+    const modal = document.getElementById('modal');
+    document.getElementById('openContact').addEventListener('click', ()=> modal.style.display='flex');
+    document.getElementById('closeModal').addEventListener('click', ()=> modal.style.display='none');
+    modal.addEventListener('click', (e)=> { if(e.target === modal) modal.style.display='none'; });
+
+    document.getElementById('sendBtn').addEventListener('click', ()=>{
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email || !message){
+        alert('Please fill name, email and a short message.');
+        return;
+      }
+      // Simulated send:
+      alert('Message sent — thanks! (This is a demo. Hook this up to your backend/email.)');
+      // Clear form and close
+      document.getElementById('name').value='';
+      document.getElementById('email').value='';
+      document.getElementById('message').value='';
+      modal.style.display='none';
+    });
+  </script>
+</body>
+</html>

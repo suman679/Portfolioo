@@ -1,0 +1,197 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suman Kumar — Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">SK</div>
+        <span class="brand-name">Suman Kumar</span>
+      </div>
+      <nav class="nav">
+        <button class="nav-link" data-tab="about">About</button>
+        <button class="nav-link" data-tab="skills">Skills</button>
+        <button class="nav-link" data-tab="projects">Projects</button>
+        <button class="nav-link" data-tab="contact">Contact</button>
+      </nav>
+      <div class="actions">
+        <button id="themeToggle" class="btn ghost" aria-label="Toggle theme">🌓</button>
+        <a class="btn primary" href="hire me.html" data-tab="contact">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero/Profile Card -->
+    <section class="hero"> 
+      <div class="container">
+        <div class="profile-card">
+          <div class="cover"></div>
+          <img class="avatar" src="suman.jpg.jpeg" alt="Profile photo" />
+          <div class="profile-body">
+            <h1>Suman Jha</h1>
+            <p class="subtitle">Full‑Stack Developer • UI/UX Enthusiast</p>
+            <div class="quick-actions">
+              <a class="btn primary" href="contact.html">Contact</a>
+              <a class="btn ghost" href="project.html" data-tab="projects">View Projects</a>
+              <a class="btn ghost" href="https://www.linkedin.com/in/suman-kumar-j8084/"  rel="noreferrer">LinkedIn</a>
+              <a class="btn ghost" href="https://www.instagram.com/star_s_suman/">InstaGram</a>
+               <a class="btn ghost" href="https://github.com/suman679">GitHub</a>
+             <a class="btn ghost" href="contact.html">Resume</a>
+
+
+
+            </div>
+            <ul class="stats">
+              <li><span class="num" id="statExp"></span><span class="label">GitHub</span></li>
+              <li><span class="num" id="statProj">4</span><span class="label">Projects</span></li>
+              <li><span class="num" id="statClients">500+</span><span class="label">LinkedIn connection</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabs Content -->
+    <section class="tabs container">
+      <div class="tabs-header">
+        <button class="tab-btn" data-tab="#about">About</button>
+       <a  class="tab-btn" href="skills.html"data-tab="#skills">Skills</a>
+       <a  class="tab-btn"  href="project.html"data-tab="projects">Projects</a>
+              <a class="tab-btn" href="contact.html">Contact</a>
+
+      </div>
+
+      <div id="about" class="tab-panel active">
+        <h2>About Me</h2>
+        <p>
+          Hi, I’m Suman, a passionate and self-driven web developer. I enjoy building creative and functional websites that combine clean design with strong functionality. My journey into web development started with curiosity about how websites work, and over time I turned that interest into a skill. I work with HTML, CSS, JavaScript, and modern frameworks to bring ideas to life. My goal is to keep learning, improving, and developing projects that make a real impact.
+        </p>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>What I Do</h3>
+            <ul>
+              <li>Responsive websites</li>
+              <li>REST APIs with Node/Express</li>
+              <li>UI/UX wireframes & prototypes</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <h3>Currently Learning</h3>
+            <ul>
+              <li>React + TypeScript</li>
+              <li>Data viz with D3</li>
+              <li>System design basics</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <h3>Highlights</h3>
+            <ul>
+              <li>Completed several freelance projects with happy clients</li>
+
+<li>Solved 100+ coding problems to improve logic skills</li>
+
+<li>Created reusable UI components for faster development</li>
+
+<li>Active learner who keeps up with latest web trends</li>
+
+<li>Worked in small teams to build and test apps</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+         <h2>Skills</h2> 
+        <div class="chips">
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS3</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">Express</span>
+          <span class="chip">MongoDB</span>
+          <span class="chip">Git</span>
+          <span class="chip">Figma</span>
+          <span class="chip">Python</span>
+
+        </div>
+        <div class="skill-bars">
+          <div class="skill"><span>HTML/CSS</span><div class="bar"><i style="width: 90%"></i></div></div>
+          <div class="skill"><span>JavaScript</span><div class="bar"><i style="width: 80%"></i></div></div>
+          <div class="skill"><span>Node.js</span><div class="bar"><i style="width: 75%"></i></div></div>
+        </div>
+        
+   <link rel="stylesheet" href="project.css" />
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="project-container">
+
+    <!-- StopWatch -->
+    <div class="project-card">
+      <img src="stopwatch.jpg" alt="StopWatch">
+      <h3>StopWatch</h3>
+      <p>Classic StopWatch built with HTML, CSS, and JavaScript.</p>
+      <a href="clock.html" class="btn" >Open</a>
+      <a href="downloads/clock.zip" class="btn" download>Download Source</a>
+    </div>
+
+    <!-- Tic Tac Toe -->
+    <div class="project-card">
+      <img src="unnamed.png" alt="Tic Tac Toe">
+      <h3>Tic Tac Toe</h3>
+      <p>Two-player Tic Tac Toe game with simple UI.</p>
+      <a href="tictoc.html" class="btn">Play Now</a>
+      <a href="download/tictoc.zip" class="btn" download>Download Source</a>
+    </div>
+<!-- To Do List -->
+      <div class="project-card">
+      <img src="todo.jpg" alt="To-Do List">
+      <h3>To-Do List</h3>
+      <p>“A simple To-Do List app to add, complete, and delete daily tasks with local storage support for saving progress.” ✅.</p>
+      <a href="To-Do.html" class="btn">Open</a>
+      <a href="download/To-Do.zip" class="btn" download>Download Source</a>
+    </div>
+      <!-- Calculator -->
+       <div class="project-card">
+      <img src="calculator.png" alt="Calculator">
+      <h3>Calculator</h3>
+      <p>“A basic Calculator app to perform simple arithmetic operations with a clean and responsive design.” 🧮</p>
+      <a href="calculater.html" class="btn">Open</a>
+      <a href="calculater.zip" class="btn" download>Download Source</a>
+    </div>
+  </div>
+</section>
+ <section id="contact" class="card" style="margin-top:18px">
+        <h2 style="margin-top:0">Contact</h2>
+        <p style="color:var(--muted)">Want to work together? Send a quick message — I reply within a few days.</p>
+        <form id="contactForm">
+          <input id="name" placeholder="Your name" required />
+          <input id="email" type="email" placeholder="Your email" required />
+          <input id="subject" placeholder="Subject" />
+          <textarea id="message" placeholder="Message" required></textarea>
+          <button class="btn" type="submit">Send message</button>
+          <div id="status" style="color:var(--muted);font-size:13px;margin-top:8px"></div>
+        </form>
+      </section>
+      </div> 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Suman Jha. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">🐱</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+      </div>
+    </div>
+  </footer>
+  <!-- Link JS into HTML (defer = load after HTML) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
